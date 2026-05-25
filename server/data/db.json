@@ -1,0 +1,205 @@
+{
+  "users": [
+    {
+      "id": "owner-1",
+      "name": "Site Owner",
+      "email": "owner@sunsettours.com",
+      "passwordHash": "$2a$10$2qJf5vX9sY2M5i6O8r3UQe9lK8i2vY8Y3xvQ3v9b5s8d3R0u2nJ9e",
+      "role": "owner"
+    }
+  ],
+  "packages": [
+    {
+      "id": "pkg-1",
+      "title": "Coastal Weekend Escape",
+      "location": "Mirissa Coast",
+      "duration": "2 Days / 1 Night",
+      "price": 180,
+      "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+      "description": "Relaxed seaside itinerary with scenic stops, comfortable transport, and sunset dining.",
+      "highlights": ["Private pickup", "Beach lunch", "Flexible stops"]
+    },
+    {
+      "id": "pkg-2",
+      "title": "Hill Country Signature Tour",
+      "location": "Nuwara Eliya",
+      "duration": "3 Days / 2 Nights",
+      "price": 260,
+      "image": "https://images.unsplash.com/photo-1485251424281-a74d65f14cf1?auto=format&fit=crop&w=1200&q=80",
+      "description": "A premium highland trip with tea estates, cool weather, and curated viewpoints.",
+      "highlights": ["Tea estate visit", "Guided scenic route", "Luxury SUV option"]
+    },
+    {
+      "id": "pkg-3",
+      "title": "Heritage Explorer Day Tour",
+      "location": "Kandy",
+      "duration": "1 Day",
+      "price": 95,
+      "image": "https://images.unsplash.com/photo-1545156521-77bd85671d30?auto=format&fit=crop&w=1200&q=80",
+      "description": "A focused city tour covering cultural attractions and local food spots.",
+      "highlights": ["Temple entry support", "Local lunch", "Small-group friendly"]
+    }
+    ,
+    {
+      "id": "pkg-4",
+      "title": "Sinharaja Rainforest & Lion's Gate",
+      "location": "Sinharaja",
+      "duration": "1-2 Days",
+      "price": 150,
+      "image": "https://picsum.photos/seed/sinharaja/1200/800",
+      "description": "A guided trek through lush rainforest, spotting endemic birds and wildlife at the historic Lion's Gate.",
+      "highlights": ["Guided rainforest trek", "Birdwatching", "Conservation-focused"]
+    },
+    {
+      "id": "pkg-5",
+      "title": "Habarana Wildlife Safari",
+      "location": "Habarana",
+      "duration": "Full Day",
+      "price": 120,
+      "image": "https://picsum.photos/seed/habarana/1200/800",
+      "description": "Early-morning and late-afternoon safaris targeting elephants, deer, and other wildlife in the Habarana circuit.",
+      "highlights": ["Jeep safari", "Elephant sightings", "Village visit option"]
+    },
+    {
+      "id": "pkg-6",
+      "title": "Yala National Park Safari",
+      "location": "Yala",
+      "duration": "Full Day",
+      "price": 140,
+      "image": "https://picsum.photos/seed/yala/1200/800",
+      "description": "A classic safari experience with chances to spot leopards, elephants, and rich birdlife across varied habitats.",
+      "highlights": ["Experienced naturalist", "Safari jeep", "Photo stops"]
+    },
+    {
+      "id": "pkg-7",
+      "title": "Ella Scenic Escape",
+      "location": "Ella",
+      "duration": "2 Days",
+      "price": 180,
+      "image": "https://picsum.photos/seed/ella/1200/800",
+      "description": "Hike Little Adam's Peak, visit Nine Arch Bridge, and enjoy panoramic tea-country vistas.",
+      "highlights": ["Guided hikes", "Railway viewpoint", "Local food sampling"]
+    },
+    {
+      "id": "pkg-8",
+      "title": "Udawalawe Safari & Elephant Transit Home",
+      "location": "Udawalawe",
+      "duration": "Full Day",
+      "price": 130,
+      "image": "https://picsum.photos/seed/udawalawe/1200/800",
+      "description": "Morning safari in Udawalawe National Park followed by an optional visit to the Elephant Transit Home.",
+      "highlights": ["Elephant herds", "Birdwatching", "Optional sanctuary visit"]
+    },
+    {
+      "id": "pkg-9",
+      "title": "Nuwara Eliya Tea Experience",
+      "location": "Nuwara Eliya",
+      "duration": "2 Days / 1 Night",
+      "price": 210,
+      "image": "https://picsum.photos/seed/nuwaraeliya/1200/800",
+      "description": "Tea estate tours, scenic drives, and a crisp-country stay in Nuwara Eliya's cool highlands.",
+      "highlights": ["Tea factory tour", "Estate walks", "Cool-climate views"]
+    },
+    {
+      "id": "pkg-10",
+      "title": "Mirissa Whale-Watching & Coastal Day",
+      "location": "Mirissa",
+      "duration": "Full Day",
+      "price": 170,
+      "image": "https://picsum.photos/seed/mirissa/1200/800",
+      "description": "Start at sea for whale and dolphin watching, then relax on golden beaches with seafood lunch options.",
+      "highlights": ["Whale sightings", "Boat trip", "Beach time"]
+    },
+    {
+      "id": "pkg-11",
+      "title": "Polhena Beach Relax",
+      "location": "Polhena",
+      "duration": "Day Trip",
+      "price": 85,
+      "image": "https://picsum.photos/seed/polhena/1200/800",
+      "description": "Gentle snorkeling, calm waters, and a lazy beach day at Polhena's sheltered bay.",
+      "highlights": ["Snorkeling", "Beach picnic", "Family friendly"]
+    },
+    {
+      "id": "pkg-12",
+      "title": "Hiriketiya Bay Surf & Chill",
+      "location": "Hiriketiya",
+      "duration": "2 Days",
+      "price": 160,
+      "image": "https://picsum.photos/seed/hiriketiya/1200/800",
+      "description": "Surf coaching, relaxed bayside cafes, and time to unwind at one of the island's friendliest surf spots.",
+      "highlights": ["Surf lessons", "Beach yoga", "Sunset cafes"]
+    },
+    {
+      "id": "pkg-13",
+      "title": "Arugam Bay Surf Break",
+      "location": "Arugam Bay",
+      "duration": "3 Days",
+      "price": 220,
+      "image": "https://picsum.photos/seed/arugambay/1200/800",
+      "description": "World-class surf, relaxed beachfront stays, and laid-back nightlife in eastern Sri Lanka.",
+      "highlights": ["Surf guides", "Beachside stays", "Local seafood"]
+    },
+    {
+      "id": "pkg-14",
+      "title": "Nilaveli & Trincomalee Coastal Daytrip",
+      "location": "Nilaveli / Trincomalee",
+      "duration": "Full Day",
+      "price": 150,
+      "image": "https://picsum.photos/seed/nilaveli/1200/800",
+      "description": "Clear-water beaches, snorkeling and historic forts around the Trincomalee coastline.",
+      "highlights": ["Snorkeling", "Fort visit", "Coastal picnic"]
+    }
+  ],
+  "gallery": [
+    {
+      "id": "gal-1",
+      "title": "Sunset departure",
+      "image": "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1200&q=80",
+      "caption": "A calm start to a curated coastal escape."
+    },
+    {
+      "id": "gal-2",
+      "title": "Tea country view",
+      "image": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=1200&q=80",
+      "caption": "Green hills and polished private transport."
+    },
+    {
+      "id": "gal-3",
+      "title": "City heritage stop",
+      "image": "https://images.unsplash.com/photo-1500835556837-99ac94a94552?auto=format&fit=crop&w=1200&q=80",
+      "caption": "Comfortable travel with memorable local stops."
+    },
+    {
+      "id": "gal-4",
+      "title": "Premium vehicle setup",
+      "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80",
+      "caption": "The owner-driver keeps every trip personal and organized."
+    }
+  ],
+  "bookings": [
+    {
+      "id": "book-1",
+      "customerId": "demo-customer",
+      "customerName": "Demo Customer",
+      "packageId": "pkg-1",
+      "packageTitle": "Coastal Weekend Escape",
+      "travelDate": "2026-06-12",
+      "members": 2,
+      "vehicle": "Car",
+      "additionalDetails": "Need an early pickup from the city.",
+      "status": "Confirmed",
+      "createdAt": "2026-05-25T00:00:00.000Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "customerId": "demo-customer",
+      "name": "Demo Customer",
+      "rating": 5,
+      "comment": "Smooth booking process and a great private tour experience.",
+      "createdAt": "2026-05-25T00:00:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+node_modules
+dist
+server/node_modules
+server/dist
+server/data/sunset-tours.sqlite
+server/data/sunset-tours.sqlite-wal
+server/data/sunset-tours.sqlite-shm
+.DS_Store
+npm-debug.log*
