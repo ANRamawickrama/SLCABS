@@ -159,6 +159,10 @@ function App() {
 
   async function handlePackageSubmit(event) {
     event.preventDefault();
+    if (!session?.token || profile?.role !== 'owner') {
+      showNotice('You must be signed in as the owner to perform this action.');
+      return;
+    }
     setLoading(true);
     try {
       const payload = {
@@ -185,6 +189,10 @@ function App() {
 
   async function handleGallerySubmit(event) {
     event.preventDefault();
+    if (!session?.token || profile?.role !== 'owner') {
+      showNotice('You must be signed in as the owner to perform this action.');
+      return;
+    }
     setLoading(true);
     try {
       if (editingGalleryId) {
@@ -205,13 +213,37 @@ function App() {
   }
 
   async function deletePackage(id) {
-    await api.deletePackage(id, session.token);
-    await refreshData();
+    if (!session?.token || profile?.role !== 'owner') {
+      showNotice('Owner privileges required to delete packages.');
+      return;
+    }
+    setLoading(true);
+    try {
+      await api.deletePackage(id, session.token);
+      showNotice('Package deleted.');
+      await refreshData();
+    } catch (error) {
+      showNotice(error.message);
+    } finally {
+      setLoading(false);
+    }
   }
 
   async function deleteGalleryItem(id) {
-    await api.deleteGalleryItem(id, session.token);
-    await refreshData();
+    if (!session?.token || profile?.role !== 'owner') {
+      showNotice('Owner privileges required to delete gallery items.');
+      return;
+    }
+    setLoading(true);
+    try {
+      await api.deleteGalleryItem(id, session.token);
+      showNotice('Gallery image deleted.');
+      await refreshData();
+    } catch (error) {
+      showNotice(error.message);
+    } finally {
+      setLoading(false);
+    }
   }
 
   function handleLogout() {
@@ -458,10 +490,14 @@ function App() {
 
               <form className="card owner-card stack" onSubmit={handlePackageSubmit}>
                 <h4>{editingPackageId ? 'Update package' : 'Add package'}</h4>
-                <label>Title<input value={packageForm.title} onChange={(event) => setPackageForm({ ...packageForm, title: event.target.value })} /></label>
-                <label>Location<input value={packageForm.location} onChange={(event) => setPackageForm({ ...packageForm, location: event.target.value })} /></label>
-                <label>Duration<input value={packageForm.duration} onChange={(event) => setPackageForm({ ...packageForm, duration: event.target.value })} /></label>
-                <label>Price<input type="number" value={packageForm.price} onChange={(event) => setPackageForm({ ...packageForm, price: event.target.value })} /></label>
+                <div className="two-col">
+                  <label>Title<input value={packageForm.title} onChange={(event) => setPackageForm({ ...packageForm, title: event.target.value })} /></label>
+                  <label>Location<input value={packageForm.location} onChange={(event) => setPackageForm({ ...packageForm, location: event.target.value })} /></label>
+                </div>
+                <div className="two-col">
+                  <label>Duration<input value={packageForm.duration} onChange={(event) => setPackageForm({ ...packageForm, duration: event.target.value })} /></label>
+                  <label>Price<input type="number" value={packageForm.price} onChange={(event) => setPackageForm({ ...packageForm, price: event.target.value })} /></label>
+                </div>
                 <label>Image URL<input value={packageForm.image} onChange={(event) => setPackageForm({ ...packageForm, image: event.target.value })} /></label>
                 <label>Description<textarea rows="3" value={packageForm.description} onChange={(event) => setPackageForm({ ...packageForm, description: event.target.value })} /></label>
                 <label>Highlights<textarea rows="4" value={packageForm.highlights} onChange={(event) => setPackageForm({ ...packageForm, highlights: event.target.value })} /></label>

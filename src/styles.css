@@ -577,6 +577,136 @@ input:focus, textarea:focus, select:focus {
   gap: 18px;
 }
 
+/* Polished owner dashboard cards */
+.owner-grid {
+  gap: 24px;
+  align-items: start;
+}
+
+.owner-card {
+  padding: 22px;
+  border-radius: 22px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.96), rgba(249,244,255,0.92));
+  border: 1px solid rgba(145, 112, 219, 0.08);
+  box-shadow: 0 18px 40px rgba(91,46,158,0.06);
+}
+
+.owner-card h4 {
+  margin: 0 0 14px 0;
+  color: var(--accent-strong);
+  font-size: 1.05rem;
+}
+
+/* Form label and input polish */
+.owner-card label {
+  display: block;
+  font-weight: 600;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.owner-card input, .owner-card textarea, .owner-card select {
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(145,112,219,0.08);
+  background: rgba(255,255,255,0.96);
+}
+
+.owner-card input:focus, .owner-card textarea:focus, .owner-card select:focus {
+  border-color: rgba(156,124,255,0.36);
+  box-shadow: 0 6px 18px rgba(145,112,219,0.06);
+}
+
+/* Give owner cards a consistent minimum height for visual rhythm */
+.owner-grid > .owner-card {
+  min-height: 420px;
+}
+
+/* Small tweaks for action buttons in lists */
+.inline-actions button:hover {
+  background: rgba(91,46,158,0.06);
+}
+
+.owner-card .owner-list.compact .owner-row { padding: 10px }
+
+
+/* Bookings list */
+.owner-list {
+  display: grid;
+  gap: 12px;
+}
+
+.owner-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+  padding: 14px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.9);
+  border: 1px solid rgba(145,112,219,0.06);
+}
+
+.owner-row strong { display:block; color:var(--text); }
+.owner-row p { margin: 6px 0 0; color:var(--muted); font-size:0.92rem }
+
+.owner-row .status-badge {
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(161,123,255,0.12), rgba(91,46,158,0.08));
+  color: var(--accent-strong);
+  font-weight: 700;
+  font-size: 0.88rem;
+}
+
+/* Forms in owner cards should stretch and pin CTAs */
+.owner-card.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.owner-card.stack label { margin-bottom: 4px }
+.owner-card.stack .owner-list.compact { margin-top: 8px; max-height: 220px; overflow: auto; }
+
+.owner-card .inline-actions button {
+  background: transparent;
+  border: 0;
+  color: var(--accent-strong);
+  font-weight: 700;
+  padding: 6px 8px;
+  border-radius: 8px;
+}
+
+/* Two-column helper for owner forms */
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+@media (max-width: 720px) {
+  .two-col { grid-template-columns: 1fr }
+}
+
+/* Form CTAs */
+.owner-card .primary-btn {
+  width: 100%;
+  border-radius: 12px;
+  padding: 12px 16px;
+  font-weight: 800;
+  box-shadow: 0 12px 28px rgba(116,76,255,0.16);
+}
+
+@media (max-width: 1100px) {
+  .owner-grid { grid-template-columns: 1fr 1fr }
+}
+
+@media (max-width: 720px) {
+  .owner-grid { grid-template-columns: 1fr }
+  .owner-card { padding: 16px }
+}
+
 .owner-list {
   display: grid;
   gap: 12px;
